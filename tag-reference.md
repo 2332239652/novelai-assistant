@@ -2,6 +2,21 @@
 
 本速查表基于 Danbooru 中文对照表（5481 条标签映射）整理，覆盖全年龄和 NSFW 内容。
 
+## 成组示例索引
+
+按主题进入对应文件，搜小节号或关键词。单词中英映射见本表下方。
+
+- [头像、叙事、双人递伞](ref-starter.md)
+- [全局分工、权重、画师名、数字结尾 §1.1–1.3](ref-weights.md)
+- [多人互动、属性归属、角色框 §1.4、1.9](ref-people.md)
+- [自定义负面词与 UC 长度 §1.5](ref-negative.md)
+- [V5 标签、文字、负强调和多语言 §1.7](ref-vocab.md)
+- [画风范式与历史画师串 §1.8](ref-styles.md)
+- [质量词、旧负面词、常用画风、茉子画风、表情 §3.1–3.6](ref-defaults.md)
+- [成人题材及连续多页示例 §3.7–3.8](ref-special.md)
+- [用户已确认画师串](v5-confirmed-artist-strings.md)
+- [其他模型、漫画和反读](topic-index.md)
+
 ## 核心标签映射
 
 ### 角色基本属性
@@ -767,6 +782,6 @@
 - 官方文档: https://docs.novelai.net
 - Reddit 社区: https://reddit.com/r/NovelAi
 - 中文对照表来源: Editor阿巧的 Danbooru 中文标签对照表
-- 本 Skill 画师串库: `artist-strings.md`
+- 本 Skill 画师串库: [旧画师串](_deprecated_nai3/artist-strings.md)
 - 本 Skill 角色标签库: `game-character-tags.md`
 - 本 Skill 社区配方库: `community-recipes.md`

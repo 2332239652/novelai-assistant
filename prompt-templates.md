@@ -24,7 +24,7 @@
 
 ### V5 推荐模板
 
-V5 官方明确支持更强的自然语言、多人角色、透明度和文字渲染。实用默认写法是：base 描述场景/布局/光线/氛围，角色框分别描述角色；用角色名、关键外观、视角和特殊能力标签做少量锚定。画师串和权重属于经验调参，先保留简单基线。
+V5 官方明确支持更强的自然语言、多人角色、透明度和文字渲染。实用默认写法是：base 描述场景/布局/光线/氛围，把人数、环境、构图和具体动作留在全局正面，角色框分别放身份、外观和服饰。需要防某个可见的失误时，只加定向反词。画师串和权重属于经验调参，先保留简单基线。
 
 ```
 [optional artist tags], 1girl, solo, high complexity,
@@ -34,10 +34,11 @@ soft morning light filters through the branches, with a cinematic medium shot.
 
 **V5 多角色 + 角色框：**
 ```
-base: 2girls, indoors, a warm classroom after sunset; the first girl stands on the left,
-the second girl sits on the right, both facing each other in a calm conversation.
-character 1: girl, blue hair, school uniform, left side, attentive expression
-character 2: girl, red hair, casual clothes, right side, seated, gentle smile
+base: 2girls, medium shot, a station awning in the rain; the girl on the left
+offers a folded umbrella to the girl on the right, who reaches for its handle.
+character 1: girl, blue hair, school uniform
+character 2: girl, red hair, yellow raincoat
+targeted UC (only if needed): open umbrella
 ```
 
 官方建议人数标签放 base，角色框只写 `girl`/`boy`/`other`，不要在角色框重复数字。位置可用界面自定义定位；当前 MCP 的 `center_x/center_y` 和 `aic` 是实现映射，不能当作所有客户端都相同的语法。

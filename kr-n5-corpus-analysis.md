@@ -642,4 +642,4 @@ mochizuki kei · mi 398 · fungi542 · songchuan li · tuda6 · kimtoxic · nish
 
 路径：`<工作目录>\`
 
-**skill 内配套文件**：[root-curated-recipes.md](<skill目录>\root-curated-recipes.md)（13 张根目录精品的逐字配方 + 题材索引）
+**skill 内配套文件**：[root-curated-recipes.md](root-curated-recipes.md)（13 张根目录精品的逐字配方 + 题材索引）

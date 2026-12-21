@@ -1,8 +1,19 @@
 # V5 已确认画师串登记册
 
-> 记录用户**亲自验收过**的 NAI5（V5 Full）画师串。
-> 入册规则：成图须用户本人过目认可；配方逐字冻结，复现时不要增删改。
-> 使用时机：用户说「用我确认过的串」「第X串」「社区A」等表述时，直接取用对应配方。
+> 以下为项目测试中验收的配方。点名时按原文使用，个人偏好由使用者指定。
+
+---
+
+## 夏日祭（安洁莉娜） ✅
+
+**别名**：夏祭、安洁莉娜那张、安吉丽娜那张。
+
+**配方**：
+```
+[[[artist:dishwasher1910]]], {{yd_(orange_maru)}}, [artist:ciloranko], [artist:sho_(sho_lwlw)], [ningen mame], year 2024
+```
+
+**来源**：用户确认的 NovelAI Diffusion V5《终末地》安洁莉娜夏祭成图。括号、拼写与 `year 2024` 按原文保留。只复用画风时取上面这一行，不带原图角色、夏祭场景或负面词。
 
 ---
 
@@ -339,6 +350,60 @@ artist:sho (sho lwlw), artist:tianliang duohe fangdongye, artist:kappe, artist:f
 
 ---
 
+## ask1 ✅
+
+**别名**：鎏金（纯画师版）
+
+**配方**：
+```
+1.2::artist:ask (askzy)::, 0.85::artist:rella::, 0.45::artist:starshadowmagician::
+```
+
+**实测**：V5Lab #261、#271、#281。V5 Full，832×1216，28 步，CFG 5，Euler a，Karras。
+
+---
+
+## anmi1 ✅
+
+**别名**：清透（纯画师版）
+
+**配方**：
+```
+artist:anmi, artist:hiten (hitenkei), artist:kurehito misaki
+```
+
+**实测**：V5Lab #264、#274、#284。V5 Full，832×1216，28 步，CFG 5，Euler a，Karras。
+
+---
+
+## 强光影 ✅
+
+**别名**：V5 501 图鉴 #82（完整配方）
+
+**配方**：
+```
+1.7:: painterly, thick brushstrokes，watercolor painting::,
+artist:rella,artist:arisu_syndrome,artist:konya_karasue,artist:yoneyama mai,year_2026,
+top aesthetic,best quality,aesthetic,absurdres,movie tonal,cinematic shot
+```
+
+**实测**：V5Lab #161、#173、#258、#268、#278。V5 Full，832×1216，28 步，CFG 5，Euler a，Karras。
+
+---
+
+## 动画画风 ✅
+
+**配方**：
+```
+year 2024, anime screencap, cel shading
+```
+
+**用法**：追求清晰、舒适的现代动画截图感。接在角色和场景描述后，默认不叠加画师串或复古滤镜。
+
+**实测**：V5Lab #111（若叶睦，10 分）、#315（白银圭）、#322–324（樱羽艾玛、胡桃、三月七）。V5 Full，832×1216，28 步，CFG 6，Euler a，Karras。
+
+---
+
 ## 🇰🇷 韩网社区串（外部语料反读 · 未经本机验收）
 
 > ⚠️ **性质说明**：以下三条**不是**用户本人验收过的串，而是 2026-10-09 从韩网 N5 作品集（935 张，391 张反读成功）中提取的**高复用社区配方**。
@@ -390,4 +455,3 @@ artist:sho (sho lwlw), artist:tianliang duohe fangdongye, artist:kappe, artist:f
 | 风格倾向 | 高饱和、细长身形（`2::slender::`）；`uchikaze` 以 **2.0 权重**主导 |
 | 语法特征 | ⭐ **负强调教科书**：`-2::wide shot::`（防镜头拉远）+ `-2::multiple views, speech bubble, text, background human::`（防分格/气泡/路人）+ `-5::anatomical nonsense::`（修解剖）+ `-1.5::artist collaboration::` |
 | ⚠️ 注意 | ① `-5::anatomical nonsense::` 是本语料中最强解剖负强调，**在正常通道下稳定**（此前"大倍数负强调崩坏"应归因旧镜像通道）；② 此族含大量 NSFW 变身/多男场景，`faceless male` + 女方框写满是其主要写法 |
-
