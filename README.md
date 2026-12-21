@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
 [![NovelAI](https://img.shields.io/badge/NovelAI-V5-purple.svg)](https://novelai.net/)
 
 **一个面向 AI Agent 的 NovelAI 提示词工程 Skill —— 让 AI 用自然语言帮你写 Danbooru 风格提示词**
@@ -80,7 +80,9 @@ git clone https://github.com/2332239652/novelai-assistant.git
 
 ## 📄 许可证
 
-[MIT](./LICENSE)
+本项目维护者有权授权的原创部分采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。除第 2 条列明的 Anthropic 等排除方外，其他使用者可按条款商用、修改和再分发。再分发时须保留版权、许可声明和第 2 条限制。
+
+第三方内容沿用各自的授权。此前按 MIT 发布的版本保留原授权。 SGSxingchen 的上游贡献继续适用 [原 MIT 许可](THIRD_PARTY_NOTICES.md)。
 
 ## 🙏 致谢
 
